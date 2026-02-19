@@ -1,0 +1,6 @@
+
+<suite name="Suite.login">
+  <test thread-count="5" name="Test">
+  <parameter "></parameter>
+  </test> <!-- Test -->
+</suite> <!-- Suite.login -->
